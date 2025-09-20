@@ -21,6 +21,9 @@ A full-stack application designed to manage student grades and attendance. This 
   - **JavaScript**: Provides dynamic interactivity for the application.
   - **TypeScript**: Ensures type safety and scalability in the frontend code.
 
+- **Contributors**:
+  - **Aditya**
+
 ## Installation
 
 ### Prerequisites
@@ -28,7 +31,6 @@ A full-stack application designed to manage student grades and attendance. This 
 - **.NET SDK** (version 5 or later) for backend development.
 - **Node.js** (version 14 or later) for frontend development.
 - **SQL Database** (e.g., Microsoft SQL Server) for data storage.
-
 ### Clone the repository
 
 ```bash
